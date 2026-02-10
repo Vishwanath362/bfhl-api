@@ -10,7 +10,7 @@ app.use(express.json());
 const PORT = process.env.PORT || 3000;
 const OFFICIAL_EMAIL = "vishwanath2402.be23@chitkara.edu.in";
 
-// ---------- Utils ----------
+
 
 function fibonacci(n) {
   if (!Number.isInteger(n) || n < 0) throw new Error("Invalid fibonacci input");
@@ -47,7 +47,7 @@ function lcm(arr) {
   return arr.reduce((acc, val) => lcmTwo(acc, val));
 }
 
-// ---------- Routes ----------
+
 
 app.get("/health", (req, res) => {
   res.status(200).json({
